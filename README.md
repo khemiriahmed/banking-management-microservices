@@ -46,7 +46,7 @@ Règles fortes : chaque service a sa propre base, le Gateway n'est pas une couch
 ## Structure du dépôt
 
 ```text
-.
+
 ├── backend/                  # microservices Spring Boot
 │   ├── config-server/
 │   ├── discovery-server/
