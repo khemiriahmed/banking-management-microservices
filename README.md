@@ -81,7 +81,6 @@ git commit -m "feat(user): expose GET /users/me"
 git switch develop
 git merge --no-ff sprint/03-user-service -m "Merge sprint/03-user-service into develop"
 git push origin develop sprint/03-user-service
-```
 
 Messages : `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `build`, `ci`. Détail complet : [docs/git-workflow.md](docs/git-workflow.md).
 
