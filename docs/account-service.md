@@ -69,8 +69,7 @@ Codes d'erreur JSON : `400` validation/montant/référence invalide, `401` JWT o
 ## Tests
 
 ```powershell
-$env:JAVA_HOME='C:\Users\Ahmed\AppData\Local\Temp\opencode\toolchain\jdk-17.0.21+9'; $env:PATH="$env:JAVA_HOME\bin;C:\Users\Ahmed\AppData\Local\Temp\opencode\toolchain\apache-maven-3.9.16\bin;$env:PATH"; mvn -B -f backend/account-service/pom.xml test
-```
+$env:JAVA_HOME='C:\Users\Ahmed\AppData\Local\Temp\opencode\toolchain\jdk-17.0.21+9'; $env:PATH="$env:JAVA_HOME\bin;C:\Users\Ahmed\AppData\Local\Temp\opencode\toolchain\apache-maven-3.9.16\bin;$env:PATH"; mvn -B -f 
 
 Couverture : `JwtTokenVerifierTest` (claims, expiration, subject invalide), `AccountServiceTest` et `AccountServiceIntegrationTest` (Sprint 4), `BeneficiaryServiceTest` (validation, unicité, propriété, mapping), `BeneficiaryIntegrationTest` (CRUD via MockMvc, isolation entre clients, référence masquée, doublon `409`, entrées invalides `400`, H2 + Flyway) et crédit externe idempotent via `V3__create_external_accounts.sql`, `ExternalAccount`, `ExternalAccountCredit` et `/internal/accounts/external-credit`. 28 tests verts.
 
