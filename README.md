@@ -65,7 +65,7 @@ Règles fortes : chaque service a sa propre base, le Gateway n'est pas une couch
 ├── .github/workflows/        # CI GitHub Actions
 ├── infrastructure/docker-compose.yml  # anticipé en Sprint 2
 └── README.md
-```
+
 Package Java de base : `com.ahmedkh.banking` (ex. `com.ahmedkh.banking.account`).
 
 ## Git — travail quotidien
