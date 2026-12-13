@@ -98,7 +98,7 @@ Lancer toute la plateforme avec Docker (mode retenu) :
 copy infrastructure\.env.example infrastructure\.env
 # renseigner les mots de passe DB, JWT_SECRET, INTERNAL_SERVICE_TOKEN et RABBITMQ_PASSWORD
 docker compose -f infrastructure/docker-compose.yml --env-file infrastructure/.env up -d --build
-```
+
 
 Le frontend est ensuite disponible sur `http://localhost:4200` et l'API Gateway sur `http://localhost:8080`.
 
