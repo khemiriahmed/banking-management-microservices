@@ -17,7 +17,7 @@ Application web bancaire **fictive** à but pédagogique : inscription, authenti
 
 ## Architecture cible
 
-```mermaid
+``mermaid
 flowchart TD
     UI[Angular 15] -->|HTTPS / REST / JWT| GW[API Gateway]
     GW --> DS[Eureka Discovery]
